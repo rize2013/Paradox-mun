@@ -1,13 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Paradox International MUN — Paradox MUN | Feb 28 – Mar 3, 2027</title>
-  <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Mystical Luxury Display/Serif + Clean Readable Body -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -15,7 +12,6 @@
     rel="stylesheet"
   />
   <script>
-    // Configure Tailwind theme tokens matching Midnight Purple, Obsidian Black, Antique Gold & Pearl White
     tailwind.config = {
       theme: {
         extend: {
@@ -44,7 +40,6 @@
     };
   </script>
   <style>
-    /* Deep Midnight Purple & Obsidian luxury canvas */
     body {
       background-color: #0b0b0d;
       color: #f5f1e8;
@@ -56,7 +51,6 @@
         radial-gradient(circle at 50% 88%, rgba(29, 11, 43, 0.65) 0%, transparent 58%);
     }
 
-    /* Subtle celestial starlight & velvet weave texture */
     .celestial-grid {
       background-image:
         radial-gradient(rgba(223, 197, 123, 0.13) 1px, transparent 1px),
@@ -65,7 +59,6 @@
       background-position: 0 0, 24px 24px;
     }
 
-    /* Glassmorphic Deep Velvet & Obsidian surface */
     .royale-glass {
       background: linear-gradient(155deg, rgba(29, 11, 43, 0.68) 0%, rgba(11, 11, 13, 0.92) 100%);
       backdrop-filter: blur(12px);
@@ -77,13 +70,11 @@
       border-color: rgba(223, 197, 123, 0.68);
     }
 
-    /* Decorative antique gold divider */
     .gold-rule {
       height: 1px;
       background: linear-gradient(90deg, transparent, rgba(184, 154, 82, 0.62), rgba(223, 197, 123, 0.88), rgba(184, 154, 82, 0.62), transparent);
     }
 
-    /* Smooth pulse for celestial art */
     @keyframes gentleFloat {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-4px); }
@@ -92,7 +83,6 @@
       animation: gentleFloat 5s ease-in-out infinite;
     }
 
-    /* Custom scrollbar for desktop */
     ::-webkit-scrollbar {
       width: 9px;
     }
@@ -110,7 +100,7 @@
   </style>
 </head>
 <body class="antialiased selection:bg-caramel/30 selection:text-velvet">
-  <!-- Toast / Status Banner (replaces browser alerts) -->
+  <!-- Toast Banner -->
   <div
     id="status-toast"
     role="status"
@@ -133,44 +123,48 @@
 
   <!-- Top Navigation Bar -->
   <header class="sticky top-0 z-40 border-b border-caramel/25 bg-truffle/85 backdrop-blur-lg">
-    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
-      <!-- Brand Mark -->
-      <a href="#top" class="flex items-center gap-3 group focus:outline-none">
-        <!-- Crescent & Star Celestial Emblem SVG -->
-        <svg class="h-9 w-9 text-velvet transition-transform duration-300 group-hover:scale-105" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex min-w-0 items-center gap-2.5 group focus:outline-none">
+        <svg class="h-8 w-8 shrink-0 text-velvet transition-transform duration-300 group-hover:scale-105 sm:h-9 sm:w-9" viewBox="0 0 40 40" fill="none" aria-hidden="true">
           <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-opacity="0.3" stroke-width="1.2" />
           <path d="M24.5 9.5A11.5 11.5 0 1 0 30.5 29.5A9.5 9.5 0 1 1 24.5 9.5Z" fill="currentColor" fill-opacity="0.88" />
           <path d="M28 11L29.1 13.9L32 15L29.1 16.1L28 19L26.9 16.1L24 15L26.9 13.9L28 11Z" fill="#cda84f" />
         </svg>
-        <div>
-          <span class="block font-mystic text-base font-bold tracking-wider text-velvet sm:text-lg">
+        <div class="truncate">
+          <span class="block truncate font-mystic text-sm font-bold tracking-wider text-velvet sm:text-lg">
             PARADOX MUN
           </span>
-          <span class="block font-editorial text-xs italic tracking-wide text-lavenderSoft">
+          <span class="hidden truncate font-editorial text-xs italic tracking-wide text-lavenderSoft sm:block">
             Paradox International MUN
           </span>
         </div>
       </a>
 
-      <!-- Desktop Navigation -->
-      <nav class="hidden items-center gap-6 text-sm font-medium text-lavenderSoft lg:flex" aria-label="Primary Navigation">
-        <a href="#committees" class="transition hover:text-velvet">Committees</a>
+      <nav class="hidden items-center gap-5 text-sm font-medium text-lavenderSoft lg:flex" aria-label="Primary Navigation">
+        <a href="#committees" class="transition hover:text-velvet">Committees &amp; Agenda</a>
         <a href="#schedule" class="transition hover:text-velvet">4-Day Schedule</a>
+        <a href="#prizes-fees" class="transition hover:text-velvet">Prizes &amp; Passes</a>
         <a href="#chairs-gallery" class="transition hover:text-velvet">Chairs &amp; EB</a>
-        <a href="#winners-hall" class="transition hover:text-velvet">Winners</a>
-        <a href="#roadmap" class="transition hover:text-velvet">Timeline</a>
+        <a href="#partners" class="transition hover:text-velvet">Partners</a>
         <a href="#faq" class="transition hover:text-velvet">FAQ</a>
       </nav>
 
-      <!-- Register CTA & Mobile Menu Toggle -->
-      <div class="flex items-center gap-2.5">
+      <div class="flex shrink-0 items-center gap-2">
+        <button
+          type="button"
+          id="nav-portal-btn"
+          onclick="openPortalModal()"
+          class="whitespace-nowrap rounded-full border border-caramel/60 bg-royale/55 px-3.5 py-2 text-xs font-semibold tracking-wide text-velvet transition hover:border-velvet hover:bg-royale/80 sm:px-4"
+        >
+          Delegate Login
+        </button>
         <a
           href="https://docs.google.com/forms/d/e/1FAIpQLSfesjK_kce1uyYeMjFqMTdocmI7IzidiwLu7plswhjbBC79GQ/viewform?usp=dialog"
           target="_blank"
           rel="noopener noreferrer"
-          class="rounded-full border border-velvet/70 bg-gradient-to-r from-caramel to-velvet px-4 py-2 text-xs font-bold uppercase tracking-wider text-truffle shadow-goldGlow transition hover:brightness-110 sm:px-5 sm:text-sm"
+          class="whitespace-nowrap rounded-full border border-velvet/70 bg-gradient-to-r from-caramel to-velvet px-3.5 py-2 text-xs font-bold uppercase tracking-wider text-truffle shadow-goldGlow transition hover:brightness-110 sm:px-4"
         >
-          Register Now
+          Register
         </a>
         <button
           type="button"
@@ -179,7 +173,7 @@
           aria-expanded="false"
           aria-controls="mobile-nav"
           aria-label="Toggle Menu"
-          class="rounded-xl border border-caramel/40 bg-royale/40 p-2.5 text-velvet hover:border-velvet lg:hidden"
+          class="rounded-xl border border-caramel/40 bg-royale/40 p-2 text-velvet hover:border-velvet lg:hidden"
         >
           <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path id="menu-icon-path" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -188,38 +182,35 @@
       </div>
     </div>
 
-    <!-- Mobile Drawer Menu -->
     <div id="mobile-nav" class="hidden border-t border-caramel/20 bg-truffleDeep/95 px-4 py-4 lg:hidden">
-      <div class="flex flex-col space-y-3 text-sm font-medium text-lavenderSoft">
-        <a href="#committees" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Committees</a>
+      <div class="flex flex-col space-y-2.5 text-sm font-medium text-lavenderSoft">
+        <button type="button" onclick="closeMobileMenu(); openPortalModal();" class="rounded-lg bg-royale/45 px-3 py-2 text-left font-semibold text-velvet">
+          Open Delegate Account &amp; Agenda
+        </button>
+        <a href="#committees" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Committees &amp; Agenda</a>
         <a href="#schedule" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">4-Day Schedule &amp; Time Zones</a>
+        <a href="#prizes-fees" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Prizes &amp; Registration</a>
         <a href="#chairs-gallery" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Executive Board &amp; Chairs</a>
-        <a href="#winners-hall" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Winners Showcase</a>
-        <a href="#roadmap" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Roadmap &amp; Timeline</a>
+        <a href="#partners" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">Official Partners</a>
         <a href="#faq" onclick="closeMobileMenu()" class="rounded-lg px-3 py-2 hover:bg-royale/40 hover:text-velvet">FAQ</a>
       </div>
     </div>
   </header>
 
-  <!-- Hero Section -->
   <main id="top">
+    <!-- Hero Section -->
     <section class="relative overflow-hidden celestial-grid pt-12 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
-      <!-- Decorative Crescent Moon Phases Art (deep midnight purple & antique gold) -->
       <div class="pointer-events-none absolute -right-12 top-10 hidden opacity-40 xl:block float-slow" aria-hidden="true">
         <svg width="160" height="420" viewBox="0 0 160 420" fill="none">
           <circle cx="80" cy="55" r="24" fill="#1d0b2b" stroke="#dfc57b" stroke-width="1.2" />
           <path d="M88 32A24 24 0 1 0 88 78A18 18 0 1 1 88 32Z" fill="#dfc57b" />
-
           <circle cx="80" cy="145" r="24" fill="#1d0b2b" stroke="#b89a52" stroke-width="1.2" />
           <path d="M80 121A24 24 0 1 0 80 169A13 13 0 1 1 80 121Z" fill="#b89a52" />
-
           <circle cx="80" cy="235" r="24" fill="#dfc57b" fill-opacity="0.92" stroke="#b89a52" stroke-width="1.5" />
           <circle cx="73" cy="228" r="3" fill="#1d0b2b" fill-opacity="0.45" />
           <circle cx="88" cy="242" r="4.5" fill="#1d0b2b" fill-opacity="0.35" />
-
           <circle cx="80" cy="325" r="24" fill="#1d0b2b" stroke="#b89a52" stroke-width="1.2" />
           <path d="M80 301A24 24 0 1 1 80 349A13 13 0 1 0 80 301Z" fill="#dfc57b" />
-
           <line x1="80" y1="84" x2="80" y2="116" stroke="#b89a52" stroke-opacity="0.45" stroke-dasharray="3 4" />
           <line x1="80" y1="174" x2="80" y2="206" stroke="#b89a52" stroke-opacity="0.45" stroke-dasharray="3 4" />
           <line x1="80" y1="264" x2="80" y2="296" stroke="#b89a52" stroke-opacity="0.45" stroke-dasharray="3 4" />
@@ -228,14 +219,12 @@
 
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="mx-auto max-w-4xl text-center">
-          <!-- Event Pill -->
           <div class="inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-caramel/45 bg-royale/35 px-4 py-1.5 text-xs font-medium tracking-wider text-velvet uppercase backdrop-blur-sm sm:text-sm">
             <span>☾ 4-Day Online International Conference</span>
             <span class="text-caramel">•</span>
             <span>Feb 28 – Mar 3, 2027</span>
           </div>
 
-          <!-- Main Display Title -->
           <h1 class="mt-6 font-mystic text-3xl font-bold leading-tight tracking-wide text-ivory sm:text-5xl lg:text-6xl">
             Paradox <span class="bg-gradient-to-r from-velvet via-caramel to-velvet bg-clip-text text-transparent">International</span> MUN
           </h1>
@@ -247,25 +236,50 @@
             Four days of sharp diplomatic debate, high-stakes crisis arcs, and cross-border dialogue across five signature committees—culminating in our <strong class="font-semibold text-velvet">Grand Closing &amp; Prize Ceremony on Day 4 (March 3, 2027)</strong>.
           </p>
 
-          <!-- Primary CTAs -->
           <div class="mt-8 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
+            <button
+              type="button"
+              onclick="openPortalModal()"
+              class="w-full rounded-full border border-velvet bg-gradient-to-r from-caramel via-velvet to-caramel px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-truffle shadow-goldGlow transition duration-200 hover:scale-[1.02] hover:brightness-110 sm:w-auto"
+            >
+              Open Delegate Account &amp; Agenda
+            </button>
             <a
               href="https://docs.google.com/forms/d/e/1FAIpQLSfesjK_kce1uyYeMjFqMTdocmI7IzidiwLu7plswhjbBC79GQ/viewform?usp=dialog"
               target="_blank"
               rel="noopener noreferrer"
-              class="w-full rounded-full border border-velvet bg-gradient-to-r from-caramel via-velvet to-caramel px-7 py-3.5 text-sm font-bold uppercase tracking-wider text-truffle shadow-goldGlow transition duration-200 hover:scale-[1.02] hover:brightness-110 sm:w-auto"
-            >
-              Open Official Registration Form ↗
-            </a>
-            <a
-              href="#committees"
               class="w-full rounded-full border border-caramel/50 bg-royale/40 px-7 py-3.5 text-sm font-semibold tracking-wide text-ivory transition hover:border-velvet hover:bg-royale/65 sm:w-auto"
             >
-              Explore 5 Committees
+              Register for Conference ↗
             </a>
           </div>
 
-          <!-- Live Countdown Timer to February 28, 2027 (00:00:00 IST / 18:30 UTC Feb 27) -->
+          <!-- Active Signed-In Delegate Strip -->
+          <div id="active-delegate-banner" class="mt-6 hidden rounded-2xl border border-velvet/55 bg-royale/55 px-4 py-3 text-left shadow-royaleCard sm:flex sm:items-center sm:justify-between">
+            <div class="text-xs sm:text-sm">
+              <span class="font-semibold text-velvet">Signed in as <span id="banner-delegate-name"></span></span>
+              <span class="mx-2 text-caramel">•</span>
+              <span id="banner-delegate-committee" class="text-lavenderSoft"></span>
+            </div>
+            <div class="mt-2 flex items-center gap-2 sm:mt-0">
+              <button
+                type="button"
+                onclick="openPortalModal()"
+                class="rounded-full border border-velvet/60 bg-truffleDeep/80 px-3.5 py-1 text-xs font-semibold text-velvet hover:bg-royale"
+              >
+                View Profile &amp; Agenda
+              </button>
+              <button
+                type="button"
+                onclick="signOutDelegate()"
+                class="rounded-full border border-caramel/30 px-3 py-1 text-xs text-lavenderSoft hover:text-ivory"
+              >
+                Sign Out
+              </button>
+            </div>
+          </div>
+
+          <!-- Countdown Timer -->
           <div class="mt-10 rounded-3xl border border-caramel/35 bg-truffleDeep/80 p-5 shadow-royaleCard backdrop-blur-md sm:p-7">
             <div class="flex flex-col items-center justify-between gap-2 border-b border-caramel/20 pb-3.5 sm:flex-row">
               <span class="font-editorial text-base italic text-velvet sm:text-lg">
@@ -296,7 +310,7 @@
             </div>
           </div>
 
-          <!-- Secretariat / Leadership Credits (Clean & Private) -->
+          <!-- Leadership Cards -->
           <div class="mt-8 grid grid-cols-1 gap-4 text-left sm:grid-cols-2">
             <div class="royale-glass flex items-center gap-4 rounded-2xl p-4 shadow-royaleCard">
               <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-velvet/50 bg-royale/70 font-mystic text-lg font-bold text-velvet">
@@ -326,28 +340,26 @@
 
     <div class="gold-rule"></div>
 
-    <!-- Five Committees Section with Interactive Modals -->
+    <!-- Five Committees & Agendas Section -->
     <section id="committees" class="py-16 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
           <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Five Chambers of Debate</span>
           <h2 class="mt-2 font-mystic text-2xl font-bold text-ivory sm:text-4xl">
-            Committees &amp; <span class="text-velvet">Crisis Councils</span>
+            Committees &amp; <span class="text-velvet">Agendas</span>
           </h2>
           <p class="mt-3 text-sm leading-relaxed text-lavenderSoft sm:text-base">
-            Select any committee below to inspect its mandate, debate style, and delegate/leadership details. The <strong class="text-velvet">Avengers Council Committee Head</strong> role is currently open for applications.
+            Select any committee to read its full agenda, debate focus, and leadership status. The <strong class="text-velvet">Avengers Council Committee Head</strong> position is currently open.
           </p>
         </div>
 
-        <div id="committees-grid" class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <!-- Populated cleanly via JS & accessible buttons -->
-        </div>
+        <div id="committees-grid" class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3"></div>
       </div>
     </section>
 
     <div class="gold-rule"></div>
 
-    <!-- International-Friendly 4-Day Schedule & Interactive Time-Zone Converter -->
+    <!-- 4-Day Schedule & Interactive Time-Zone Converter -->
     <section id="schedule" class="celestial-grid py-16 sm:py-24">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
@@ -357,11 +369,10 @@
               4-Day Schedule &amp; <span class="text-velvet">Time-Zone Converter</span>
             </h2>
             <p class="mt-3 text-sm leading-relaxed text-lavenderSoft sm:text-base">
-              Designed around cross-continental evening/crossover windows so delegates across South Asia, the Middle East, Europe, and the Americas can join comfortably. <strong class="text-velvet">Day 4 (March 3)</strong> concludes with the Grand Closing &amp; Prize Ceremony.
+              Built for delegates across regions from <strong class="text-velvet">February 28 to March 3, 2027</strong>, concluding with the Day 4 Prize Ceremony.
             </p>
           </div>
 
-          <!-- Interactive Time-Zone Selector -->
           <div class="rounded-2xl border border-caramel/45 bg-truffleDeep/90 p-4 shadow-royaleCard sm:min-w-[300px]">
             <label for="tz-select" class="block text-xs font-semibold uppercase tracking-widest text-velvet">
               View Session Times In
@@ -371,7 +382,7 @@
               onchange="renderSchedule()"
               class="mt-2 w-full rounded-xl border border-caramel/40 bg-royale/55 px-3.5 py-2.5 text-sm font-medium text-ivory focus:border-velvet focus:outline-none"
             >
-              <option value="IST" selected>India Standard Time (IST — UTC+5:30)</option>
+             <option value="IST" selected>India Standard Time (IST — UTC+5:30)</option>
               <option value="UTC">Coordinated Universal Time (UTC+0:00)</option>
               <option value="GMT">UK / Greenwich Mean Time (GMT — UTC+0:00)</option>
               <option value="EST">US Eastern Time (EST — UTC-5:00)</option>
@@ -380,3 +391,766 @@
             </select>
             <p id="tz-note" class="mt-2 text-xs text-lavenderSoft">
               Showing times in IST (UTC+5:30)
+            </p>
+          </div>
+        </div>
+
+        <div id="schedule-grid" class="mt-10 grid grid-cols-1 gap-5 md:grid-cols-2"></div>
+      </div>
+    </section>
+
+    <div class="gold-rule"></div>
+
+    <!-- Registration & Prize Pool -->
+    <section id="prizes-fees" class="py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <div class="royale-glass rounded-3xl p-6 shadow-royaleCard sm:p-8">
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Delegate Access</span>
+            <h2 class="mt-2 font-mystic text-2xl font-bold text-ivory sm:text-3xl">
+              Registration <span class="text-velvet">Fee</span>
+            </h2>
+            <div class="mt-4 flex items-baseline gap-3">
+              <span class="font-mystic text-3xl font-bold text-velvet sm:text-4xl">₹249</span>
+              <span class="font-editorial text-xl text-lavenderSoft">/ $3 USD</span>
+            </div>
+            <p class="mt-3 text-sm leading-relaxed text-lavenderSoft">
+              Accessible delegate entry across 150 planned delegate seats (plus 20 Secretariat &amp; EB roles), covering all 4 days of committee sessions, official certificates, and eligibility for awards.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a
+                href="https://docs.google.com/forms/d/e/1FAIpQLSfesjK_kce1uyYeMjFqMTdocmI7IzidiwLu7plswhjbBC79GQ/viewform?usp=dialog"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="rounded-full border border-velvet bg-gradient-to-r from-caramel to-velvet px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-truffle shadow-goldGlow transition hover:brightness-110"
+              >
+                Register Now ↗
+              </a>
+              <a
+                href="https://chat.whatsapp.com/KcG6itmJixpKf2ZIxGlMk1"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="rounded-full border border-caramel/50 bg-royale/45 px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-ivory transition hover:border-velvet"
+              >
+                Join WhatsApp Community
+              </a>
+            </div>
+          </div>
+
+          <div class="royale-glass rounded-3xl p-6 shadow-royaleCard sm:p-8">
+            <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Award Breakdown</span>
+            <h2 class="mt-2 font-mystic text-2xl font-bold text-ivory sm:text-3xl">
+              ₹11,500 <span class="text-velvet">Prize Pool</span>
+            </h2>
+            <p class="mt-2 text-sm text-lavenderSoft">
+              Awarded across 5 committees at the Day 4 Prize Ceremony (₹2,300 per committee):
+            </p>
+            <ul class="mt-4 space-y-2.5 text-sm text-ivory">
+              <li class="flex items-center justify-between rounded-xl border border-caramel/25 bg-truffleDeep/65 px-4 py-2.5">
+                <span class="text-lavenderSoft">Best Delegate (×5)</span>
+                <span class="font-semibold text-velvet">₹1,000 each</span>
+              </li>
+              <li class="flex items-center justify-between rounded-xl border border-caramel/25 bg-truffleDeep/65 px-4 py-2.5">
+                <span class="text-lavenderSoft">High Commendation (×5)</span>
+                <span class="font-semibold text-velvet">₹700 each</span>
+              </li>
+              <li class="flex items-center justify-between rounded-xl border border-caramel/25 bg-truffleDeep/65 px-4 py-2.5">
+                <span class="text-lavenderSoft">Special Mention (×5)</span>
+                <span class="font-semibold text-velvet">₹600 each</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-rule"></div>
+
+    <!-- Executive Board & Chairs -->
+    <section id="chairs-gallery" class="celestial-grid py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Leadership &amp; Dais</span>
+          <h2 class="mt-2 font-mystic text-2xl font-bold text-ivory sm:text-4xl">
+            Executive Board &amp; <span class="text-velvet">Committee Chairs</span>
+          </h2>
+          <p class="mt-3 text-sm leading-relaxed text-lavenderSoft sm:text-base">
+            Final dais rosters are announced as committee appointments are confirmed.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="royale-glass rounded-2xl p-5 shadow-royaleCard">
+            <div class="text-xs uppercase tracking-widest text-caramel">Secretariat</div>
+            <h3 class="mt-1 font-editorial text-xl font-semibold text-ivory">Siddhi &amp; Isha Irfan</h3>
+            <p class="mt-2 text-xs leading-relaxed text-lavenderSoft">
+              Founder &amp; President (Siddhi) and Co-Chair (Isha Irfan) leading conference operations, delegate experience, and committee coordination.
+            </p>
+          </div>
+          <div class="royale-glass rounded-2xl p-5 shadow-royaleCard">
+            <div class="text-xs uppercase tracking-widest text-velvet">Open Leadership Role</div>
+            <h3 class="mt-1 font-editorial text-xl font-semibold text-ivory">Avengers Council — Committee Head</h3>
+            <p class="mt-2 text-xs leading-relaxed text-lavenderSoft">
+              Applications open for crisis direction and council moderation in the Avengers Council.
+            </p>
+          </div>
+          <div class="royale-glass rounded-2xl p-5 shadow-royaleCard">
+            <div class="text-xs uppercase tracking-widest text-caramel">Dais Announcements</div>
+            <h3 class="mt-1 font-editorial text-xl font-semibold text-ivory">Committee Chairs &amp; Moderators</h3>
+            <p class="mt-2 text-xs leading-relaxed text-lavenderSoft">
+              Full chair and co-chair assignments across all five chambers will be published prior to February 2027.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-rule"></div>
+
+    <!-- Official Partners -->
+    <section id="partners" class="py-16 sm:py-24">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Inter-Conference Network</span>
+          <h2 class="mt-2 font-mystic text-2xl font-bold text-ivory sm:text-4xl">
+            Official <span class="text-velvet">Collaboration Partner</span>
+          </h2>
+        </div>
+
+        <div class="mt-8 royale-glass rounded-3xl p-6 shadow-royaleCard sm:p-8">
+          <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+            <div>
+              <span class="inline-block rounded-full border border-caramel/40 bg-royale/55 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-velvet">
+                Official Collaboration Partner
+              </span>
+              <h3 class="mt-3 font-mystic text-xl font-bold text-ivory sm:text-2xl">Horizon MUN</h3>
+              <p class="mt-2 max-w-2xl text-sm leading-relaxed text-lavenderSoft">
+                Partnering with <strong class="text-ivory">Horizon MUN</strong> (coordinated with Ayaan Chawla) to expand cross-community diplomatic outreach and delegate participation ahead of February 28, 2027.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="gold-rule"></div>
+
+    <!-- FAQ & Direct Contact -->
+    <section id="faq" class="celestial-grid py-16 sm:py-24">
+      <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+        <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Quick Answers</span>
+        <h2 class="mt-2 font-mystic text-2xl font-bold text-ivory sm:text-4xl">
+          Frequently Asked <span class="text-velvet">Questions</span>
+        </h2>
+
+        <div class="mt-8 space-y-4">
+          <div class="royale-glass rounded-2xl p-5">
+            <h3 class="font-editorial text-lg font-semibold text-velvet">When and how is Paradox MUN hosted?</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-lavenderSoft">
+              Paradox International MUN is a 4-day online international conference running from <strong class="text-ivory">February 28 to March 3, 2027</strong>, ending with the Day 4 Prize Ceremony.
+            </p>
+          </div>
+          <div class="royale-glass rounded-2xl p-5">
+            <h3 class="font-editorial text-lg font-semibold text-velvet">What is the registration fee and prize structure?</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-lavenderSoft">
+              Registration is <strong class="text-ivory">₹249 / $3 USD</strong>. Across the five committees, the total cash prize pool is <strong class="text-ivory">₹11,500</strong> (₹1,000 Best Delegate, ₹700 High Commendation, and ₹600 Special Mention per committee).
+            </p>
+          </div>
+          <div class="royale-glass rounded-2xl p-5">
+            <h3 class="font-editorial text-lg font-semibold text-velvet">How can I reach the Secretariat?</h3>
+            <p class="mt-1.5 text-sm leading-relaxed text-lavenderSoft">
+              Join the official WhatsApp community at
+              <a href="https://chat.whatsapp.com/KcG6itmJixpKf2ZIxGlMk1" target="_blank" rel="noopener noreferrer" class="underline text-velvet hover:text-ivory">
+                chat.whatsapp.com/KcG6itmJixpKf2ZIxGlMk1
+              </a>
+              or message the Secretariat on WhatsApp at <strong class="text-ivory">+91 7408212006</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-caramel/25 bg-truffleDeep py-8 text-center text-xs text-lavenderSoft">
+    <div class="mx-auto max-w-7xl px-4">
+      <p class="font-mystic text-sm text-velvet">PARADOX INTERNATIONAL MUN</p>
+      <p class="mt-1">Feb 28 – Mar 3, 2027 • WhatsApp: +91 7408212006</p>
+    </div>
+  </footer> 
+    <!-- Committee Detail & Agenda Modal -->
+  <div
+    id="committee-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div class="royale-glass relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-3xl p-6 shadow-royaleCard sm:p-7">
+      <button
+        type="button"
+        onclick="closeCommitteeModal()"
+        aria-label="Close modal"
+        class="absolute right-5 top-5 text-lavenderSoft hover:text-velvet"
+      >
+        ✕
+      </button>
+      <span id="modal-tag" class="text-xs font-semibold uppercase tracking-widest text-caramel"></span>
+      <h3 id="modal-title" class="mt-1 font-mystic text-xl font-bold text-velvet sm:text-2xl"></h3>
+      <p id="modal-agenda" class="mt-2 font-editorial text-lg italic text-ivory"></p>
+      <p id="modal-desc" class="mt-3 text-sm leading-relaxed text-lavenderSoft"></p>
+
+      <div class="mt-4 rounded-2xl border border-caramel/25 bg-truffleDeep/70 p-4">
+        <div class="text-xs font-bold uppercase tracking-widest text-velvet">Committee Agenda Points</div>
+        <ul id="modal-agenda-points" class="mt-2.5 space-y-2 text-xs leading-relaxed text-lavenderSoft sm:text-sm"></ul>
+      </div>
+
+      <div id="modal-status" class="mt-4 rounded-xl border border-caramel/30 bg-truffleDeep/70 px-3.5 py-2.5 text-xs text-velvet"></div>
+      <div class="mt-6 flex justify-end gap-3">
+        <button
+          type="button"
+          onclick="closeCommitteeModal()"
+          class="rounded-full border border-caramel/40 px-4 py-2 text-xs font-semibold text-lavenderSoft hover:text-ivory"
+        >
+          Close
+        </button>
+        <a
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfesjK_kce1uyYeMjFqMTdocmI7IzidiwLu7plswhjbBC79GQ/viewform?usp=dialog"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="rounded-full border border-velvet bg-gradient-to-r from-caramel to-velvet px-5 py-2 text-xs font-bold uppercase tracking-wider text-truffle"
+        >
+          Apply / Register ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Delegate Account Portal Modal (Login + Profile + Registered Committee Agenda) -->
+  <div
+    id="portal-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 p-4 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="portal-modal-title"
+  >
+    <div class="royale-glass relative max-h-[92vh] w-full max-w-2xl overflow-y-auto rounded-3xl p-6 shadow-royaleCard sm:p-8">
+      <button
+        type="button"
+        onclick="closePortalModal()"
+        aria-label="Close delegate portal"
+        class="absolute right-5 top-5 text-lavenderSoft hover:text-velvet"
+      >
+        ✕
+      </button>
+
+      <!-- Login View -->
+      <div id="portal-login-view">
+        <span class="text-xs font-semibold uppercase tracking-[0.22em] text-caramel">Delegate Access</span>
+        <h3 id="portal-modal-title" class="mt-1 font-mystic text-2xl font-bold text-velvet">
+          Open Your Registered Account
+        </h3>
+        <p class="mt-2 text-sm text-lavenderSoft">
+          Enter your registered details to view your <strong class="text-ivory">Delegate Profile</strong> and your committee's <strong class="text-ivory">Agenda &amp; Session Brief</strong>, or load a sample delegate account to test.
+        </p>
+
+        <form onsubmit="handleDelegateLogin(event)" class="mt-5 space-y-4">
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label for="login-name" class="block text-xs font-semibold uppercase tracking-wider text-velvet">Full Name</label>
+              <input
+                id="login-name"
+                type="text"
+                required
+                placeholder="e.g. Aarav Sharma"
+                class="mt-1.5 w-full rounded-xl border border-caramel/40 bg-truffleDeep/80 px-3.5 py-2.5 text-sm text-ivory placeholder:text-lavenderSoft/40 focus:border-velvet focus:outline-none"
+              />
+            </div>
+            <div>
+              <label for="login-email" class="block text-xs font-semibold uppercase tracking-wider text-velvet">Registered Email</label>
+              <input
+                id="login-email"
+                type="email"
+                required
+                placeholder="delegate@example.com"
+                class="mt-1.5 w-full roundedxl border border-caramel/40 bg-truffleDeep/80 px-3.5 py-2.5 text-sm text-ivory placeholder:text-lavenderSoft/40 focus:border-velvet focus:outline-none"
+              />
+            </div>
+            /div>
+          </div>
+
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label for="login-committee" class="block text-xs font-semibold uppercase tracking-wider text-velvet">Registered Committee</label>
+              <select
+                id="login-committee"
+                class="mt-1.5 w-full rounded-xl border border-caramel/40 bg-royale/65 px-3.5 py-2.5 text-sm text-ivory focus:border-velvet focus:outline-none"
+              >
+                <option value="WHO">WHO — World Health Organization</option>
+                <option value="UNHRC">UNHRC — UN Human Rights Council</option>
+                <option value="AVENGERS">Avengers Council (Crisis)</option>
+                <option value="UNSC">UNSC — UN Security Council</option>
+                <option value="DISEC">DISEC — UNGA First Committee</option>
+              </select>
+            </div>
+            <div>
+              <label for="login-portfolio" class="block text-xs font-semibold uppercase tracking-wider text-velvet">Portfolio / Country / Role</label>
+              <input
+                id="login-portfolio"
+                type="text"
+                placeholder="e.g. New Zealand / Crisis Operative"
+                class="mt-1.5 w-full rounded-xl border border-caramel/40 bg-truffleDeep/80 px-3.5 py-2.5 text-sm text-ivory placeholder:text-lavenderSoft/40 focus:border-velvet focus:outline-none"
+              />
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <button
+              type="button"
+              onclick="fillSampleDelegate()"
+              class="rounded-full border border-caramel/40 bg-royale/40 px-4 py-2 text-xs font-semibold text-lavenderSoft hover:border-velvet hover:text-velvet"
+            >
+              ✦ Fill Sample Delegate
+            </button>
+            <button
+              type="submit"
+              class="rounded-full border border-velvet bg-gradient-to-r from-caramel to-velvet px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-truffle shadow-goldGlow hover:brightness-110"
+            >
+              Open Account &amp; Agenda →
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Logged-In Profile & Agenda View -->
+      <div id="portal-profile-view" class="hidden">
+        <div class="flex flex-wrap items-start justify-between gap-3 border-b border-caramel/25 pb-4">
+          <div>
+            <span class="inline-block rounded-full border border-velvet/45 bg-royale/60 px-3 py-0.5 text-xs font-semibold uppercase tracking-wider text-velvet">
+              Registered Delegate Profile
+            </span>
+            <h3 id="profile-name" class="mt-2 font-mystic text-2xl font-bold text-ivory"></h3>
+            <p id="profile-email" class="text-xs text-lavenderSoft"></p>
+          </div>
+          <div class="flex items-center gap-2">
+            <button
+              type="button"
+              onclick="switchToLoginForm()"
+              class="rounded-full border border-caramel/40 px-3.5 py-1.5 text-xs font-semibold text-lavenderSoft hover:text-velvet"
+            >
+              Switch Account
+            </button>
+            <button
+              type="button"
+              onclick="signOutDelegate()"
+              class="rounded-full border border-caramel/30 px-3.5 py-1.5 text-xs text-lavenderSoft hover:text-ivory"
+            >
+              Sign Out
+            </button>
+          </div>
+        </div>
+
+        <!-- Profile Summary Grid -->
+        <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
+          <div class="rounded-2xl border border-caramel/25 bg-truffleDeep/75 p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-caramel">Committee</div>
+            <div id="profile-committee" class="mt-1 font-editorial text-lg font-semibold text-velvet"></div>
+          </div>
+          <div class="rounded-2xl border border-caramel/25 bg-truffleDeep/75 p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-caramel">Portfolio / Role</div>
+            <div id="profile-portfolio" class="mt-1 font-editorial text-lg font-semibold text-ivory"></div>
+          </div>
+          <div class="rounded-2xl border border-caramel/25 bg-truffleDeep/75 p-3.5">
+            <div class="text-[11px] uppercase tracking-wider text-caramel">Delegate Pass</div>
+            <div class="mt-1 text-sm font-semibold text-velvet">₹249 / $3 USD • Active</div>
+          </div>
+        </div>
+
+        <!-- Registered Committee Agenda -->
+        <div class="mt-5 rounded-2xl border border-caramel/35 bg-royale/35 p-4 sm:p-5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold uppercase tracking-widest text-velvet">Your Committee Agenda</span>
+            <span class="text-xs text-lavenderSoft">Feb 28 – Mar 3, 2027</span>
+          </div>
+          <h4 id="profile-agenda-title" class="mt-2 font-editorial text-xl font-semibold text-ivory"></h4>
+          <p id="profile-agenda-desc" class="mt-1.5 text-xs leading-relaxed text-lavenderSoft sm:text-sm"></p>
+          <ul id="profile-agenda-points" class="mt-3 space-y-2 text-xs leading-relaxed text-ivory sm:text-sm"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'paradox_mun_delegate_session_v1';
+
+    const COMMITTEES = [
+      {
+        code: 'WHO',
+        name: 'World Health Organization',
+        tag: 'Global Health & Bioethics',
+        agenda: 'Cross-Border Pandemic Preparedness, Medical Supply Equity & Emerging Pathogen Governance',
+        desc: 'Debate international health regulations, rapid vaccine/diagnostics distribution, and coordinated crisis responses across member states.',
+        agendaPoints: [
+          'Session I (Day 1): Early-warning pathogen reporting, cross-border health corridors, and sovereign data transparency.',
+          'Session II (Day 2): Regional manufacturing hubs, intellectual property waivers in emergencies, and cold-chain equity.',
+          'Session III (Day 3): Combating health misinformation, surge workforce deployment, and binding compliance mechanisms.',
+          'Session IV (Day 4): Final resolution voting, bloc statements, and Day 4 Prize Ceremony.',
+        ],
+        status: 'Delegate seats open • ₹249 / $3 registration',
+      },
+      {
+        code: 'UNHRC',
+        name: 'UN Human Rights Council',
+        tag: 'International Law & Rights',
+        agenda: 'Digital Surveillance, Displacement Protections & Accountability in Armed Conflict',
+        desc: 'Draft actionable resolutions balancing state security, humanitarian corridors, and fundamental human rights protections.',
+        agendaPoints: [
+          'Session I (Day 1): Safeguards against unlawful digital surveillance and biometric overreach.',
+          'Session II (Day 2): Legal status, shelter, and humanitarian aid access for climate- and conflict-displaced populations.',
+          'Session III (Day 3): Fact-finding mandates, civilian protection corridors, and post-conflict accountability.',
+          'Session IV (Day 4): Draft resolution amendments, final adoption vote, and Day 4 Prize Ceremony.',
+        ],
+        status: 'Delegate seats open • ₹249 / $3 registration',
+      },
+      {
+        code: 'AVENGERS',
+        name: 'Avengers Council',
+        tag: 'High-Stakes Crisis Committee',
+        agenda: 'Multiversal Incursions, Extraterrestrial Threats & Oversight of Enhanced Assets',
+        desc: 'Fast-paced crisis directives, covert intelligence updates, and coalition negotiations when global stability hangs by a thread.',
+        agendaPoints: [
+          'Session I (Day 1): Threat assessment of anomalous spatial rifts and initial council deployment protocols.',
+          'Session II (Day 2): Crisis updates, resource allocation, and joint operational directives under time pressure.',
+          'Session III (Day 3): Escalation containment, civilian evacuation mandates, and emergency alliances.',
+          'Session IV (Day 4): Final crisis resolution, outcome debrief, and Day 4 Prize Ceremony.',
+        ],
+        status: 'Committee Head position OPEN • Delegate seats open',
+      },
+      {
+        code: 'UNSC',
+        name: 'UN Security Council',
+        tag: 'Geopolitics & Peacekeeping',
+        agenda: 'Maritime Chokepoints, Escalation Control & Hybrid Conflict in a Fractured Order',
+        desc: 'High-pressure diplomatic maneuvering, veto dynamics, and peace enforcement mandates among council members.',
+        agendaPoints: [
+          'Session I (Day 1): Freedom of navigation, energy transit security, and de-escalation confidence measures.',
+          'Session II (Day 2): Cyber/hybrid interference norms, sanctions calibration, and ceasefire verification.',
+          'Session III (Day 3): Peacekeeping mandate adjustments and diplomatic mediation frameworks.',
+          'Session IV (Day 4): Security Council resolution voting and Day 4 Prize Ceremony.',
+        ],
+        status: 'Delegate seats open • ₹249 / $3 registration',
+      },
+      {
+        code: 'DISEC',
+        name: 'UNGA First Committee (DISEC)',
+        tag: 'Security & Emerging Tech',
+        agenda: 'Autonomous Weapons Systems, Space Security & Non-Proliferation Frameworks',
+        desc: 'Examine strategic stability, dual-use technologies, and verifiable arms control agreements for the decade ahead.',
+        agendaPoints: [
+          'Session I (Day 1): Meaningful human control over lethal autonomous systems and algorithmic risk thresholds.',
+          'Session II (Day 2): Orbital debris mitigation, anti-satellite restraint, and dual-use space infrastructure.',
+          'Session III (Day 3): Modernizing non-proliferation verification and export control transparency.',
+          'Session IV (Day 4): First Committee consensus building, voting, and Day 4 Prize Ceremony.',
+        ],
+        status: 'Delegate seats open • ₹249 / $3 registration',
+      },
+    ];
+
+    const SCHEDULE_DAYS = [
+      {
+        day: 'Day 1 • Feb 28, 2027',
+        title: 'Opening Ceremony & Committee Session I',
+        startHourIST: 17,
+        endHourIST: 21,
+        note: 'Opening address, rules briefing, and initial opening speeches.',
+      },
+      {
+        day: 'Day 2 • Mar 1, 2027',
+        title: 'Moderated Caucuses & Crisis Arc I',
+        startHourIST: 17,
+        endHourIST: 21,
+        note: 'Bloc formation, working papers, and mid-conference crisis updates.',
+      },
+      {
+        day: 'Day 3 • Mar 2, 2027',
+        title: 'Draft Resolutions & Crisis Arc II',
+        startHourIST: 17,
+        endHourIST: 21,
+        note: 'Amendments, unmoderated negotiation, and resolution lobbying.',
+      },
+      {
+        day: 'Day 4 • Mar 3, 2027',
+        title: 'Final Voting & Grand Prize Ceremony',
+        startHourIST: 17,
+        endHourIST: 21,
+        note: 'Final voting procedure, closing remarks, and ₹11,500 prize pool distribution.',
+      },
+    ];
+
+    const TZ_OFFSETS = {
+      IST: { label: 'IST (UTC+5:30)', offset: 5.5 },
+      UTC: { label: 'UTC (UTC+0:00)', offset: 0 },
+      GMT: { label: 'GMT (UTC+0:00)', offset: 0 },
+      EST: { label: 'EST (UTC-5:00)', offset: -5 },
+      SGT: { label: 'SGT (UTC+8:00)', offset: 8 },
+      JST: { label: 'JST (UTC+9:00)', offset: 9 },
+    };
+
+    function getCommitteeByCode(code) {
+      return COMMITTEES.find((c) => c.code === code) || COMMITTEES[0];
+    }
+
+    function formatConvertedWindow(startIST, endIST, targetOffset) {
+      const to12Hr = (decimalHour) => {
+        const wrapped = ((decimalHour % 24) + 24) % 24;
+        const hrs = Math.floor(wrapped);
+        const mins = Math.round((wrapped - hrs) * 60);
+        const period = hrs >= 12 ? 'PM' : 'AM';
+        const h12 = hrs % 12 === 0 ? 12 : hrs % 12;
+        const mStr = mins === 0 ? '' : `:${String(mins).padStart(2, '0')}`;
+        return `${h12}${mStr} ${period}`;
+      };
+      const delta = targetOffset - 5.5;
+      return `${to12Hr(startIST + delta)} – ${to12Hr(endIST + delta)}`;
+    }
+
+    function renderCommittees() {
+      const grid = document.getElementById('committees-grid');
+      if (!grid) return;
+      grid.innerHTML = COMMITTEES.map((c, idx) => `
+        <article class="royale-glass flex flex-col justify-between rounded-3xl p-6 shadow-royaleCard transition duration-200 hover:-translate-y-0.5">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full border border-caramel/45 bg-royale/55 px-3 py-1 font-mystic text-xs font-bold tracking-wider text-velvet">
+                ${c.code}
+              </span>
+              <span class="text-xs text-lavenderSoft">${c.tag}</span>
+            </div>
+            <h3 class="mt-4 font-editorial text-2xl font-semibold text-ivory">${c.name}</h3>
+            <p class="mt-2 text-xs font-medium leading-relaxed text-velvet/90">${c.agenda}</p>
+            <p class="mt-2.5 text-sm leading-relaxed text-lavenderSoft">${c.desc}</p>
+          </div>
+          <div class="mt-6 border-t border-caramel/20 pt-4">
+            <p class="text-xs text-caramel">${c.status}</p>
+            <button
+              type="button"
+              onclick="openCommitteeModal(${idx})"
+              class="mt-3 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-velvet hover:underline"
+            >
+              Inspect Mandate &amp; Agenda <span>→</span>
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    function renderSchedule() {
+      const tzKey = document.getElementById('tz-select')?.value || 'IST';
+      const tzInfo = TZ_OFFSETS[tzKey] || TZ_OFFSETS.IST;
+      const noteEl = document.getElementById('tz-note');
+      if (noteEl) {
+        noteEl.textContent = `Showing times in ${tzInfo.label}`;
+      }
+
+      const grid = document.getElementById('schedule-grid');
+      if (!grid) return;
+      grid.innerHTML = SCHEDULE_DAYS.map((item) => {
+        const converted = formatConvertedWindow(item.startHourIST, item.endHourIST, tzInfo.offset);
+        return `
+          <div class="royale-glass rounded-2xl p-5 shadow-royaleCard">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span class="text-xs font-bold uppercase tracking-widest text-caramel">${item.day}</span>
+              <span class="rounded-full border border-velvet/40 bg-royale/60 px-3 py-1 text-xs font-semibold text-velvet">
+                ${converted} (${tzKey})
+              </span>
+            </div>
+            <h3 class="mt-3 font-editorial text-xl font-semibold text-ivory">${item.title}</h3>
+            <p class="mt-1.5 text-sm text-lavenderSoft">${item.note}</p>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openCommitteeModal(index) {
+      const c = COMMITTEES[index];
+      if (!c) return;
+      document.getElementById('modal-tag').textContent = `${c.code} • ${c.tag}`;
+      document.getElementById('modal-title').textContent = c.name;
+      document.getElementById('modal-agenda').textContent = c.agenda;
+      document.getElementById('modal-desc').textContent = c.desc;
+      document.getElementById('modal-status').textContent = c.status;
+      document.getElementById('modal-agenda-points').innerHTML = c.agendaPoints
+        .map((pt) => `<li class="flex items-start gap-2"><span class="text-velvet">✦</span><span>${pt}</span></li>`)
+        .join('');
+      const modal = document.getElementById('committee-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCommitteeModal() {
+      const modal = document.getElementById('committee-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function getSavedDelegate() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : null;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    function syncDelegateUI() {
+      const session = getSavedDelegate();
+      const navBtn = document.getElementById('nav-portal-btn');
+      const banner = document.getElementById('active-delegate-banner');
+
+      if (session && session.name) {
+        const committee = getCommitteeByCode(session.committeeCode);
+        if (navBtn) navBtn.textContent = `${session.name.split(' ')[0]}'s Profile`;
+        if (banner) {
+          banner.classList.remove('hidden');
+          banner.classList.add('flex');
+          document.getElementById('banner-delegate-name').textContent = session.name;
+          document.getElementById('banner-delegate-committee').textContent = `${committee.code} — ${session.portfolio || 'Delegate'}`;
+        }
+      } else {
+        if (navBtn) navBtn.textContent = 'Delegate Login';
+        if (banner) {
+          banner.classList.add('hidden');
+          banner.classList.remove('flex');
+        }
+      }
+    }
+
+    function renderPortalAccountView(session) {
+      const committee = getCommitteeByCode(session.committeeCode);
+      document.getElementById('profile-name').textContent = session.name;
+      document.getElementById('profile-email').textContent = session.email;
+      document.getElementById('profile-committee').textContent = `${committee.code} (${committee.name})`;
+      document.getElementById('profile-portfolio').textContent = session.portfolio || 'Assigned Delegate';
+      document.getElementById('profile-agenda-title').textContent = committee.agenda;
+      document.getElementById('profile-agenda-desc').textContent = committee.desc;
+      document.getElementById('profile-agenda-points').innerHTML = committee.agendaPoints
+        .map((pt) => `<li class="flex items-start gap-2"><span class="text-velvet">✦</span><span>${pt}</span></li>`)
+        .join('');
+
+      document.getElementById('portal-login-view').classList.add('hidden');
+      document.getElementById('portal-profile-view').classList.remove('hidden');
+    }
+
+    function switchToLoginForm() {
+      const session = getSavedDelegate();
+      if (session) {
+        document.getElementById('login-name').value = session.name || '';
+        document.getElementById('login-email').value = session.email || '';
+        document.getElementById('login-committee').value = session.committeeCode || 'WHO';
+        document.getElementById('login-portfolio').value = session.portfolio || '';
+      }
+      document.getElementById('portal-profile-view').classList.add('hidden');
+      document.getElementById('portal-login-view').classList.remove('hidden');
+    }
+
+    function fillSampleDelegate() {
+      document.getElementById('login-name').value = 'Ananya Verma';
+      document.getElementById('login-email').value = 'ananya.verma@example.org';
+      document.getElementById('login-committee').value = 'WHO';
+      document.getElementById('login-portfolio').value = 'New Zealand';
+    }
+
+    function handleDelegateLogin(event) {
+      event.preventDefault();
+      const session = {
+        name: document.getElementById('login-name').value.trim(),
+        email: document.getElementById('login-email').value.trim(),
+        committeeCode: document.getElementById('login-committee').value,
+        portfolio: document.getElementById('login-portfolio').value.trim() || 'Delegate',
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(session));
+      } catch (_) {}
+      syncDelegateUI();
+      renderPortalAccountView(session);
+      showToast(`Opened profile & agenda for ${session.name}.`);
+    }
+
+    function signOutDelegate() {
+      try {
+        localStorage.removeItem(STORAGE_KEY);
+      } catch (_) {}
+      syncDelegateUI();
+      document.getElementById('portal-profile-view').classList.add('hidden');
+      document.getElementById('portal-login-view').classList.remove('hidden');
+      showToast('Signed out of delegate account.');
+    }
+
+    function openPortalModal() {
+      const modal = document.getElementById('portal-modal');
+      const session = getSavedDelegate();
+      if (session && session.name) {
+        renderPortalAccountView(session);
+      } else {
+        document.getElementById('portal-profile-view').classList.add('hidden');
+        document.getElementById('portal-login-view').classList.remove('hidden');
+      }
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closePortalModal() {
+      const modal = document.getElementById('portal-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function updateCountdown() {
+      const target = new Date('2027-02-28T00:00:00+05:30').getTime();
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const minutes = Math.floor((diff / (1000 * 60)) % 60);
+      const seconds = Math.floor((diff / 1000) % 60);
+
+      document.getElementById('cd-days').textContent = String(days).padStart(3, '0');
+      document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+      document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+      document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+    }
+
+    function toggleMobileMenu() {
+      const nav = document.getElementById('mobile-nav');
+      const btn = document.getElementById('mobile-menu-btn');
+      const isOpen = !nav.classList.contains('hidden');
+      nav.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isOpen));
+    }
+
+    function closeMobileMenu() {
+      const nav = document.getElementById('mobile-nav');
+      const btn = document.getElementById('mobile-menu-btn');
+      nav.classList.add('hidden');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('status-toast');
+      document.getElementById('status-toast-text').textContent = msg;
+      toast.classList.remove('hidden');
+    }
+
+    function hideToast() {
+      document.getElementById('status-toast').classList.add('hidden');
+    }
+
+    renderCommittees();
+    renderSchedule();
+    syncDelegateUI();
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
+                
